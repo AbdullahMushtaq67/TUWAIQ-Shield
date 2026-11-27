@@ -1,6 +1,5 @@
 <div align="center">
   <a href="#tuwaiq-shield-v20">
-    <img src="web/branding/wordmark.png" alt="TUWAIQ Shield wordmark" width="430">
   </a>
   &nbsp;&nbsp;
   <img src="web/branding/crest.png" alt="TUWAIQ Shield mountain and circuit crest" width="130">
