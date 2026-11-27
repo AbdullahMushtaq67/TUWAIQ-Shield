@@ -3,7 +3,7 @@
   </a>
   &nbsp;&nbsp;
   <img src="web/branding/crest.png" alt="TUWAIQ Shield mountain and circuit crest" width="130">
-  <h1 id="tuwaiq-shield-v20">TUWAIQ Shield <sup>v2.0</sup></h1>
+  <h1 id="tuwaiq-shield-v20">TUWAIQ Shield <sup></sup></h1>
   <p><strong>Adversarial AI Security · Data Integrity · Model Resilience</strong></p>
   <p><em>Protect the data. Secure the intelligence.</em></p>
   <p><strong>Built by Abdullah Muhammad Mushtaq</strong></p>
